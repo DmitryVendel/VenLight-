@@ -1,0 +1,6 @@
+{
+  "name": "Lumika — Моніторинг відключень світла",
+  "description": "Додаток для моніторингу графіків відключень електроенергії (Миколаївобленерго та ДПЕМ Атомсервіс) із віджетами, сповіщеннями та вибором черг.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
